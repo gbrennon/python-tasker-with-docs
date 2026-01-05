@@ -1,0 +1,8 @@
+site_name: Python Tasker With Docs
+site_description: Documentation for Python Tasker With Docs
+site_author: Your Name
+theme:
+  name: material
+  palette: 
+    scheme: slate
+docs_dir: docs
